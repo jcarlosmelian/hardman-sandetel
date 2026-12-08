@@ -1,0 +1,5 @@
+body{font-family:Georgia,serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#222}
+h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.25}table{border-collapse:collapse;font-size:.9rem;margin:1rem 0;display:block;overflow-x:auto}
+td,th{border:1px solid #ccc;padding:.3rem .5rem;vertical-align:top}th{background:#f3f3f3}
+.aviso{background:#fff6dd;border-left:4px solid #e0a800;padding:.6rem 1rem;font-size:.95rem}
+nav{font-family:system-ui,sans-serif;font-size:.9rem;margin-bottom:1.5rem}a{color:#0b5394}code{font-size:.85rem}

@@ -1,0 +1,55 @@
+<!-- OFERTA C -->
+# OFERTA TECNICA SOBRE 2
+EXPT25-00115 Servicios de apoyo para el control y seguimiento de proyectos Smart Cities
+Albero Ingeniería Digital, S.L. (AID)
+
+
+## 1. RESUMEN EJECUTIVO
+
+Albero Ingeniería Digital, S.L. presenta a continuación su oferta técnica para el expediente de referencia, en la cual se describe la propuesta de servicio que esta empresa plantea para la prestación de los servicios objeto del contrato de acuerdo con lo establecido en los pliegos. Las ciudades y territorios inteligentes solo generan valor público cuando la tecnología desplegada funciona como se prometió, y por ello nuestra propuesta pretende convertir esta exigencia en un servicio medible que se apoya en tres pilares, que son el rigor técnico, la visibilidad total y la mejora continua. El rigor técnico se consigue mediante metodologías alineadas con estándares internacionales de inspección, auditoria y gestión de proyectos. La visibilidad total se consigue mediante una plataforma digital que pone a disposición de SANDETEL toda la información del servicio en cualquier momento y desde cualquier dispositivo. La mejora continua se consigue mediante un modelo de calidad basado en el ciclo PDCA que aprende de cada orden de trabajo. Nuestra empresa tiene experiencia en proyectos de transformación digital del sector público y aportará un equipo cualificado, herramientas probadas y una cultura de servicio orientada a resultados, al servicio de los proyectos de la Orden CITI y de las entidades locales andaluzas, todo ello con el objetivo de prestar un servicio de calidad.
+
+## 2. METODOLOGIA DE GESTION GENERAL
+
+En este apartado se describe la metodología de gestión general que se propone para la prestación de los servicios, la cual es fundamental para el buen desarrollo del contrato.
+
+2.1 Modelo de relación con el cliente. Nuestra empresa entiende la relación con SANDETEL como una alianza estratégica basada en la transparencia, la comunicación fluida y la confianza mutua, ya que consideramos que la relación con el cliente es muy importante. Se plantean tres niveles de relación que son el nivel estratégico, que tiene como objetivo el alineamiento con los objetivos de SANDETEL y se realizará con frecuencia mensual, el nivel táctico, que tiene como objetivo el seguimiento de la planificación y se realizará con frecuencia semanal, y el nivel operativo, que tiene como objetivo la resolución ágil de incidencias y se realizará de forma continua. SANDETEL contará con cuadros de mando con los principales indicadores del servicio para que pueda tomar decisiones basadas en datos. El jefe de proyecto será el interlocutor único y estará disponible por teléfono y correo electrónico para cualquier necesidad que pueda tener SANDETEL, de forma que la comunicación sea fluida en todo momento.
+
+2.2 Gestión y seguimiento de las órdenes de trabajo. Para la gestión de las órdenes de trabajo se aplica un enfoque basado en las buenas prácticas de gestión de servicios (ITIL) y de gestión de proyectos (PMBOK), que se ha adaptado a la naturaleza de los servicios del contrato, y que consiste en las fases de planificar, ejecutar, controlar y cerrar. En la fase de planificar se realiza el análisis de la orden, la estimación del esfuerzo y la asignación de los recursos. En la fase de ejecutar se realizan los trabajos según los procedimientos establecidos. En la fase de controlar se realiza el seguimiento del avance y la gestión de las desviaciones. En la fase de cerrar se realiza la entrega, la validación y las lecciones aprendidas. Las órdenes se gestionaran en la herramienta que determine SANDETEL con plena trazabilidad.
+
+2.3 Sistemas de apoyo. Nuestra empresa se adaptará a los sistemas corporativos de SANDETEL que son Redmine y Nextcloud y los complementará con nuestras propias soluciones digitales para garantizar una gestión integral y eficiente.
+
+2.4 Modelo de gestión de la calidad. El sistema de gestión de la calidad de la empresa sigue la norma ISO 9001 y se basa en el ciclo de mejora continua de Deming, que tiene cuatro fases que son Plan, en la que se definen los objetivos de calidad del servicio, Do, en la que se aplican los procedimientos y las buenas practicas, Check, en la que se revisan los entregables y los indicadores, y Act, en la que se realizan acciones de mejora. Todos los entregables se revisarán antes de su envío para garantizar que cumplen los estándares de calidad exigidos, y además se medirá periódicamente la satisfacción de SANDETEL. Como se puede observar, la calidad es un aspecto fundamental para nuestra empresa.
+
+## 3. SERVICIO DE AUDITORIA E INSPECCIONES
+
+3.1 El servicio de auditoría e inspecciones garantizará que los proyectos Smart Cities se ejecuten conforme a lo previsto en sus contratos, con independencia, objetividad y rigor técnico, y abarca la revisión documental, la inspección en campo de la instalación y la verificación del funcionamiento de infraestructuras, equipos, redes IoT y comunicaciones.
+
+3.2 Metodología de ejecución. Nuestra metodología se inspira en los principios de la norma ISO 19011 que contiene las directrices para la auditoría y en las mejores prácticas internacionales de inspección técnica. La auditoría documental consiste en un análisis exhaustivo de la documentación del proyecto para verificar su coherencia y completitud. La inspección de instalación consiste en verificar en campo que los elementos están correctamente instalados y ubicados conforme al proyecto. La inspección de funcionamiento consiste en comprobar que los sistemas funcionan correctamente y cumplen los requisitos. Cada inspección dará lugar a un informe con las conclusiones, las no conformidades detectadas y las recomendaciones.
+
+3.3 Los técnicos de la empresa dispondrán del equipamiento de medida necesario para cada tipo de inspección, como equipos de medida de redes de telecomunicaciones, de fibra óptica y de radiofrecuencia, cámaras fotográficas y medios auxiliares, con su calibración en vigor.
+
+3.4 Nuestra empresa incorpora la innovación al servicio y por ello se utilizarán drones para las inspecciones en altura y en zonas de difícil acceso, y también inteligencia artificial para analizar la información recogida y detectar patrones e incidencias de forma temprana.
+
+3.5 La seguridad de nuestros técnicos es prioritaria para nuestra empresa, por lo cual todos los trabajos de campo se realizarán conforme a la evaluación de riesgos de la empresa, con los equipos de protección individual adecuados y la formación correspondiente.
+
+3.6 Sistema SaaS de gestión y operación. El sistema que se propone es UrbiTrack, que es una plataforma en la nube diseñada para la gestión integral de activos e infraestructuras inteligentes. Es multicanal, ya que tiene acceso web y aplicación móvil. Permite la gestión de activos mediante un inventario completo con geolocalización. Permite la planificación y seguimiento de los trabajos de campo mediante órdenes de trabajo. Dispone de analítica mediante cuadros de mando e informes. En cuanto a la integración, dispone de API abiertas para conectarse con otros sistemas. En cuanto a la seguridad, cumple la normativa de protección de datos y los estándares de seguridad. En cuanto a la escalabilidad, tiene una arquitectura cloud que crece con las necesidades. La plataforma cumple los requisitos técnicos del pliego y se configurará en la fase de inicio para adaptarla a las necesidades de SANDETEL.
+
+3.7 Se pondrá a disposición de SANDETEL el vehículo en las condiciones establecidas en el pliego.
+
+3.8 CASO PRACTICO
+
+La auditoría del caso práctico se abordaría en cuatro fases. La primera fase sería la de planificación en la cual se analizaría la documentación del proyecto y se definiría el alcance, obteniéndose como resultado el plan de auditoria. La segunda fase sería la de revisión documental en la cual se verificaría la coherencia entre el proyecto, el contrato y la documentación final, obteniéndose como resultado el informe de hallazgos documentales. La tercera fase sería la de inspección en campo en la cual se verificaría la instalación de las cámaras, la red Wi-Fi, la red móvil y la fibra óptica y se realizarían pruebas de funcionamiento, obteniéndose como resultado el registro de evidencias. La cuarta fase sería la del informe final con las conclusiones, las no conformidades y las recomendaciones, obteniéndose como resultado el informe de auditoría. Se prestará especial atención a la calidad de imagen de las cámaras, a la disponibilidad de las comunicaciones y a la integración con el centro de control, ya que son los aspectos críticos de este tipo de sistemas.
+
+## 4. SERVICIO DE CONSULTORIA
+
+El servicio de consultoría de nuestra empresa combina el conocimiento sectorial y la capacidad analítica para apoyar la toma de decisiones de SANDETEL, y sigue una metodología estructurada que consiste en la comprensión de las necesidades, la recopilación de información, el análisis, las conclusiones y las recomendaciones.
+
+Caso practico. El estudio comparativo identificará las mejores soluciones del mercado, para lo cual en primer lugar se definirán los requisitos junto con SANDETEL, en segundo lugar se realizará un análisis de mercado de los principales fabricantes, en tercer lugar se realizará una evaluación comparativa según criterios técnicos y económicos, y en cuarto lugar se harán las recomendaciones. Los entregables serán el informe del estudio comparativo con resumen ejecutivo, metodología, análisis y conclusiones, y una presentación de resultados.
+
+## 5. SERVICIO DE PREVENCION DE RIESGOS LABORALES
+
+El servicio de prevención de riesgos laborales es un servicio muy importante dentro del contrato y por ello nuestra empresa le da la máxima importancia. Nuestra empresa apoyará a SANDETEL en el cumplimiento de sus obligaciones como órgano contratante en materia de prevención, conforme a la Ley 31/1995 y al RD 171/2004, y en coordinación con su Plan interno de Gestión de Riesgos Laborales. La metodología abarca la revisión de la documentación preventiva de contratistas y subcontratistas, la coordinación de actividades empresariales, las visitas de seguimiento a las obras y la propuesta de medidas preventivas y correctoras. El equipo contará con el apoyo especializado de un servicio de prevención ajeno para garantizar la máxima calidad técnica del servicio.
+
+Sistema SaaS de CAE. El sistema que se propone es SegurCAE, que dispone de gestión documental con la centralización de la documentación preventiva, control de accesos con la validación de trabajadores, alertas con avisos automáticos de caducidades, informes con cuadros de mando de cumplimiento, seguridad con cumplimiento del RGPD y multientidad con la gestión de múltiples empresas y centros.
+
+En conclusión, la empresa considera que la oferta presentada cumple con todo lo que se exige en los pliegos y se compromete a prestar el servicio con la máxima calidad, profesionalidad y orientación al cliente, contribuyendo al éxito de los proyectos de ciudad inteligente de Andalucía, por lo que confía en que sea valorada positivamente.

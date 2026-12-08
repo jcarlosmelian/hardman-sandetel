@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Oferta D · HARDMAN SANDETEL</title><link rel="stylesheet" href="estilo.css"></head><body><nav><a href="index.html">← Índice</a> · <a href="oferta-d.md">texto original (.md)</a></nav><p class="aviso">Material de la quinta entrega de la serie HARDMAN. <strong>Las cuatro memorias son sintéticas</strong>: las empresas, las plataformas y los servicios de prevención que aparecen en ellas no existen. Las escribió y las valoró una IA (Claude) para una prueba. El expediente y los criterios son reales: SANDETEL, EXPT25-00115.</p><!-- OFERTA D -->
+<h1 id="oferta-tecnica-sobre-2">OFERTA TECNICA SOBRE 2</h1>
+<p>EXPT25-00115 Servicios de apoyo para el control y seguimiento de
+proyectos Smart Cities Guadalquivir Control Técnico, S.L. (GCT)</p>
+<h2 id="resumen-ejecutivo">1. RESUMEN EJECUTIVO</h2>
+<p>Guadalquivir Control Técnico, S.L. presenta a continuación su oferta
+técnica para el expediente de referencia, en la cual se describe la
+propuesta de servicio que esta empresa plantea para la prestación de los
+servicios objeto del contrato, que son los servicios de auditoría e
+inspección, consultoría y prevención de riesgos laborales, de acuerdo
+con lo establecido en los pliegos que rigen la licitación. La propuesta
+que se presenta está pensada para los 21 proyectos CITI y no para
+proyectos Smart Cities en general, ya que nuestra empresa considera que
+es importante que la propuesta este adaptada a los proyectos concretos.
+La propuesta se basa en tres decisiones que son las que se explican a
+continuación. La primera decisión es que la inspección se realizará por
+vertical y no por proyecto, para lo cual hemos agrupado los 21 proyectos
+en cinco familias técnicas que son videovigilancia y movilidad, agua y
+riego, energía y alumbrado, plataformas horizontales y GIS y recarga de
+vehículos, y para cada familia se aplicará un protocolo de pruebas
+propio, de forma que por ejemplo el técnico que inspeccione la
+sensorización del abastecimiento de Almería (P15) y el que inspeccione
+la telegestión de riego de la Loma (P25) utilizarán la misma lista de
+comprobación, que estará calibrada para redes de sensores de agua. La
+segunda decisión es que habrá una sola fuente de verdad de los activos,
+para lo cual se utilizará nuestra plataforma TerraNodo, que está en
+producción desde 2021 en tres operadores de infraestructura, y que
+registra cada uno de los aproximadamente 15.000 elementos con su
+geometría en PostGIS, su estado de verificación y sus evidencias,
+sincronizándose con la base de datos interna de SANDETEL. La tercera
+decisión es que la calidad se controlará antes de la validación, de
+manera que ningún entregable llegará a SANDETEL sin haber pasado una
+revisión cruzada realizada por una persona diferente a la que lo ha
+elaborado, con una lista de control firmada, ya que de esta forma se
+evita que sea SANDETEL quien descubra los fallos. Como se ha indicado,
+estas tres decisiones son la base de la propuesta que se desarrolla en
+los apartados siguientes de esta oferta técnica.</p>
+<h2 id="metodologia-de-gestion-general">2. METODOLOGIA DE GESTION
+GENERAL</h2>
+<p>En este apartado se describe la metodología de gestión general que se
+propone para la prestación de los servicios, la cual es fundamental para
+el buen desarrollo del contrato y para garantizar la satisfacción del
+cliente.</p>
+<p>2.1 Modelo de relación con el cliente. Respecto al modelo de relación
+con el cliente, se plantean tres niveles de relación. En el nivel
+operativo participarán el Jefe de proyecto y los técnicos por parte de
+GCT y el responsable técnico de SANDETEL, y tendrá una frecuencia
+semanal, los lunes, con una duración de 30 minutos por videoconferencia,
+y de cada reunión se entregará el acta en 24 horas junto con la lista de
+órdenes de la semana. En el nivel ejecutivo participarán el Jefe de
+proyecto y el director de cuenta de GCT y el responsable del contrato de
+SANDETEL, y tendrá frecuencia mensual, revisándose el informe mensual y
+los indicadores. Además existirá un nivel excepcional que consiste en un
+comité de incidencias formado por el Jefe de proyecto, el técnico
+implicado y SANDETEL que se reunirá en un plazo de 4 horas hábiles desde
+que se produzca la alerta y que tendrá como resultado un plan de acción
+con responsable y fecha. Por otro lado, SANDETEL dispondrá desde la
+primera semana de un cuadro de mando en TerraNodo que se actualizará
+cada hora mediante un proceso ETL, el cual consiste en una extracción
+nocturna completa y cargas incrementales horarias desde la base de datos
+operativa, validándose la integridad mediante recuento y suma de
+control, y este cuadro de mando mostrará en tiempo real los 12
+indicadores que se indican mas adelante en el apartado 2.4, el estado de
+cada orden de trabajo y el mapa de los activos inspeccionados, de manera
+que SANDETEL no tendrá que esperar al informe mensual para conocer la
+situación del servicio. Asimismo, y en relación con la proactividad,
+todos los lunes el jefe de proyecto enviará una nota de riesgos de una
+página como máximo en la cual se recogerán los tres asuntos que puedan
+retrasar los trabajos en las cuatro semanas siguientes, tales como
+permisos municipales pendientes, accesos a cubiertas o dependencias de
+los contratistas llave en mano. Todo ello con el objetivo de que la
+relación con el cliente sea fluida y eficaz.</p>
+<p>2.2 Gestión y seguimiento de las órdenes de trabajo. Para la gestión
+de las órdenes de trabajo se ha adaptado el ciclo de ITIL v4, en
+concreto la gestión de peticiones de servicio, al ciclo especifico de
+una inspección, que consiste en las siguientes fases: recepción,
+análisis en 48 horas, propuesta de horas por perfil, aceptación por
+SANDETEL, planificación de rutas, ejecución, revisión cruzada, puesta a
+validación, y finalmente cierre y facturación. La propuesta de horas se
+realizará en 48 horas hábiles y estará desglosada por perfil, e incluirá
+por separado el tiempo de desplazamiento estimado, con el fin de poder
+controlar el limite del 50% que establece el PPT. Las ordenes se
+agruparan geográficamente, de forma que si por ejemplo se reciben
+órdenes en Jaén para Bailén (P26), La Carolina (P27) y Mengíbar (P30) se
+agruparán en una sola ruta, y según la simulación que hemos realizado
+con las ubicaciones del Anexo I el desplazamiento medio pasa de ser el
+38% a ser el 22% del tiempo de cada orden. Los estados de las órdenes
+serán visibles para SANDETEL en Redmine, respetando así la herramienta
+que SANDETEL utiliza por defecto, y además habrá un espejo en TerraNodo
+para las órdenes de campo, con trazabilidad completa. Las horas de
+corrección no se facturaran y se registraran aparte con el código
+“REWORK” para que SANDETEL las pueda ver y no se certifiquen.</p>
+<p>2.3 Sistemas de apoyo. Se utilizarán como sistemas generales Redmine
+y Nextcloud de SANDETEL. TerraNodo, que se describe en el apartado 3.6,
+y PrevenLink, que se describe en el apartado 5.3, se integrarán con
+dichos sistemas, de manera que cada orden de Redmine tendrá su ficha en
+TerraNodo, y los documentos finales se depositarán automáticamente en la
+carpeta de Nextcloud del proyecto correspondiente.</p>
+<p>2.4 Modelo de gestión de la calidad. La empresa dispone de un sistema
+certificado según la ISO 9001:2015 y la ISO 27001:2022 que se aplicará
+al contrato mediante cuatro controles concretos. El primer control, C1
+de preparación, consiste en revisar que la orden tenga protocolo, equipo
+calibrado y permisos de acceso, lo realiza el técnico antes de salir a
+campo. El segundo control, C2 de evidencias, consiste en que exista
+fotografía georreferenciada de cada elemento, la medida registrada y el
+certificado de calibración vigente adjunto, y lo hace la app móvil, que
+bloquea automáticamente si falta alguno, durante la inspección. El
+tercer control, C3 de revisión cruzada, consiste en una lista de control
+de 15 puntos del entregable que realiza un técnico distinto del autor
+antes de la puesta a validación. El cuarto control, C4 de conformidad,
+es la revisión final y firma por el jefe de proyecto antes del envío. En
+cuanto a los indicadores, son doce y estarán en el cuadro de mando, y
+son los siguientes: órdenes en plazo, horas estimadas frente a reales,
+tiempo de desplazamiento por orden, elementos inspeccionados al mes, no
+conformidades emitidas por SANDETEL (con un objetivo de menos del 3% de
+los entregables), horas de REWORK, rotación del equipo, formación del
+equipo, ejecución del presupuesto, facturación, incidencias PRL y
+documentación CAE vencida. En cuanto a la gestión de la capacidad del
+equipo, disponiendo de cuatro semanas de previsión de órdenes, el jefe
+de proyecto activará una bolsa de dos técnicos de campo de refuerzo que
+ya estarán formados en el contrato cuando la carga prevista supere el
+110% de la dedicación de referencia. Como se puede observar, la calidad
+es un aspecto fundamental para nuestra empresa.</p>
+<h2 id="servicio-de-auditoria-e-inspecciones">3. SERVICIO DE AUDITORIA E
+INSPECCIONES</h2>
+<p>3.1 En el servicio de auditoría e inspecciones distinguimos tres
+tipos de orden de trabajo que son la auditoría documental, la inspección
+de instalación, es decir, si el elemento está donde debe y como debe, y
+la inspección de funcionamiento, es decir, si el elemento hace lo que
+debe, teniendo cada tipo de orden su procedimiento de referencia y su
+plantilla de informe.</p>
+<p>3.2 Metodología de ejecución. Los procedimientos se basan en la
+UNE-EN ISO/IEC 17020 relativa a organismos de inspección en lo que
+respecta a la independencia y la trazabilidad, en la UNE 178104 sobre
+plataformas de ciudad inteligente para lo que respecta a las plataformas
+horizontales y en las normas técnicas de cada vertical. El procedimiento
+de auditoría documental, PR-AUD-01, consiste en realizar un contraste en
+tres columnas entre lo comprometido en el contrato llave en mano, lo que
+ha declarado el contratista en el as-built y lo que está registrado en
+el inventario, generando cualquier discrepancia una incidencia que se
+clasifica como critica, mayor o menor junto con una propuesta de acción.
+El procedimiento de inspección de instalación, PR-INS-02, consiste en
+una comprobación por muestreo estadístico según la ISO 2859-1, con nivel
+de inspección II, cuando existan mas de 50 elementos homogéneos, y al
+100% en los elementos críticos como son las cabeceras, nodos de red y
+armarios, verificándose la ubicación con una tolerancia de más o menos 2
+metros frente a la geometría declarada, así como la fijación, el
+etiquetado, las protecciones eléctricas y la canalización. El
+procedimiento de inspección de funcionamiento, PR-FUN-03, consiste en
+pruebas por vertical: en videovigilancia y movilidad se prueba la
+resolución efectiva, la latencia extremo a extremo, la grabación y
+retención y la visión nocturna; en redes IoT la cobertura
+LoRaWAN/NB-IoT, la tasa de entrega de paquetes en 72 horas y la batería;
+en fibra la reflectometría OTDR y las pérdidas por tramo; en Wi-Fi el
+mapa de cobertura y el caudal; y en plataformas la llegada de datos de
+extremo a extremo desde el sensor hasta el cuadro de mando
+municipal.</p>
+<p>3.3 El equipamiento de cada técnico será el siguiente: reflectómetro
+OTDR, medidor de potencia óptica, analizador de espectro portátil,
+analizador Wi-Fi, telémetro láser, cámara con GPS y escalera homologada.
+Todo el equipamiento tendrá certificado de calibración vigente, el cual
+se adjuntará automáticamente a cada informe.</p>
+<p>3.4 Como herramientas avanzadas se utilizará un dron con operador
+habilitado en categoría específica para inspeccionar báculos y cubiertas
+sin necesidad de realizar trabajos en altura, y visión artificial para
+comprobar en las fotografías de campo el etiquetado y la posición de las
+cámaras frente al proyecto, marcando las discrepancias para que sean
+revisadas por una persona y sin que nunca decida por sí sola.</p>
+<p>3.5 En cuanto a la PRL en campo, se realizará una evaluación de
+riesgos específica por tipo de orden, es decir, altura, riesgo
+eléctrico, trabajo en vía pública y trabajador solo. En los trabajos en
+altura de mas de 2 metros el técnico irá siempre acompañado. Se
+realizará un aviso de llegada y salida en la app, con alarma automática
+si la visita no se cierra.</p>
+<p>3.6 Sistema SaaS de gestión y operación. El sistema que se propone es
+TerraNodo, el cual cumple los requisitos del PPT 5.1 tal y como se
+explica a continuación. TerraNodo dispone de interfaz web y de app
+nativa para iOS y Android con funcionamiento sin conexión y
+sincronización posterior. Cubre el ciclo de vida completo mediante
+módulos de planificación, adquisición, instalación, operación y
+mantenimiento, facturación y desinstalación. Es una herramienta
+existente y consolidada ya que esta en producción desde 2021 en tres
+operadores con mas de 40.000 activos. En cuanto a la autenticación
+unificada, roles y dominios por proyecto, dispone de SSO con OpenID
+Connect, se configurarán 21 dominios (uno por cada proyecto CITI) y
+tiene roles preconfigurados para los 9 perfiles que indica el PPT. En
+cuanto al GIS sincronizable con PostgreSQL/PostGIS, tiene un motor GIS
+propio sobre PostGIS y una réplica lógica bidireccional con la base de
+datos de SANDETEL. En cuanto a la gestión económico-legal y Microsoft
+Dynamics NAV, tiene un conector NAV que está en producción para facturas
+y centros de coste. Los informes dinámicos se realizan con un generador
+de informes que utiliza el ETL descrito en el apartado 2.1. En cuanto a
+la interfaz con control remoto de accesos, existe una integración ya
+desarrollada con cerraduras electrónicas de casetas. En cuanto a datos
+abiertos de 3 estrellas, permite la exportación en CSV, xls, ods, kml,
+geojson y shapefile y la publicación en formato abierto no propietario.
+Para la migración de sistemas heredados dispone de un asistente de
+importación con mapeo de campos. Y en cuanto a los requisitos de SaaS
+24x7, mayor o igual al 99% y RPO/RTO menor o igual a 1 hora, se aloja en
+dos zonas de disponibilidad en la UE, con un RPO de 15 minutos y un RTO
+de 45 minutos y un SLA del 99,5%. El plan de puesta en marcha durará un
+mes, siendo la semana 1 para el mapa de procesos con SANDETEL y las
+pruebas de vulnerabilidades, las semanas 2 y 3 para la configuración de
+los 21 dominios y la carga inicial de los inventarios as-built, y la
+semana 4 para la formación de los usuarios de SANDETEL y de las
+entidades locales piloto, que serán Pozoblanco (P07) y Huéscar (P20). En
+el cierre se realizará la exportación íntegra y el acta de trasvase de
+conocimiento en el último mes. Hay que indicar que existe un limite
+conocido, ya que la gestión de arrendamientos de TerraNodo está pensada
+para emplazamientos de operador, por lo cual para los arrendamientos
+municipales se configurará el catalogo de servicios en el mes de inicio,
+sin que sea necesario un desarrollo nuevo.</p>
+<p>3.7 Se pondrá a disposición de SANDETEL un vehículo híbrido
+enchufable en los términos del PPT 5.2.1, con sustitución en 24 horas en
+caso de avería y tarjeta de recarga exclusiva.</p>
+<p>3.8 CASO PRACTICO</p>
+<p>El supuesto del caso práctico es un sistema de 24 cámaras en ocho
+intersecciones con una red troncal de fibra y un ultimo tramo Wi-Fi
+punto a punto en cuatro intersecciones y 4G de respaldo, y con el centro
+de control en el ayuntamiento. La auditoria se realizaría en las
+siguientes fases. En la fase 0 de preparación, de 2 días, se leería el
+contrato llave en mano, el proyecto y el as-built y se elaboraría una
+matriz de requisitos con 46 requisitos verificables, cada uno de ellos
+con su método de prueba, y se coordinaría con el contratista y con la
+policía local para el corte de carriles si fuese necesario. En la fase 1
+de auditoría documental, de 1 día, se haría el contraste en tres
+columnas según el PR-AUD-01, siendo un ejemplo de hallazgo típico que el
+proyecto prevea cámaras con WDR de 120 dB y el as-built declare un
+modelo de 100 dB, lo que sería una incidencia mayor. En la fase 2 de
+inspección de instalación, de 3 días, se inspeccionarían el 100% de los
+armarios y de las cámaras al ser elementos críticos, comprobándose la
+ubicación y orientación respecto del plano de campos de visión, la
+fijación a báculo, la toma de tierra, el etiquetado y la estanqueidad de
+los conectores, utilizándose el dron para las cámaras de más de 6
+metros. En la fase 3 de pruebas de funcionamiento, de 3 días, se
+realizarían las siguientes pruebas: en la fibra se haría OTDR en todos
+los tramos con el criterio de que la pérdida sea menor o igual al
+presupuesto de enlace del proyecto; en el Wi-Fi PtP se probaría el
+caudal sostenido durante 24 horas y la alineación con el criterio de que
+sea mayor o igual a 1,5 veces el caudal de las cámaras del enlace; en el
+4G de respaldo se haría un corte forzado de la fibra con el criterio de
+que la conmutación sea en menos de 60 segundos y sin pérdida de
+grabación de más de 60 segundos; en las cámaras se probaría la
+resolución efectiva con carta ISO 12233, la visión nocturna y las
+matrículas según el pliego del proyecto; y en el centro de control se
+probaría la latencia extremo a extremo, que debe ser menor de 500 ms, y
+la retención, que debe ser conforme a la normativa de protección de
+datos. En la fase 4 de informe, de 2 días, se elaboraría el informe de
+auditoría con el resumen ejecutivo, la matriz de los 46 requisitos
+indicando si cumple, no cumple o no es verificable, las incidencias
+clasificadas con evidencia fotográfica georreferenciada, la propuesta de
+acciones correctoras para el contratista y el dictamen sobre la
+recepción, realizándose la revisión cruzada C3 antes de su entrega. En
+total serían 11 días-persona de técnico de campo y 2 días de jefe de
+proyecto.</p>
+<h2 id="servicio-de-consultoria">4. SERVICIO DE CONSULTORIA</h2>
+<p>En cuanto al servicio de consultoría, la metodología consiste en
+cinco pasos que son la pregunta, es decir, qué decisión debe tomar
+SANDETEL, las fuentes, el análisis, la síntesis y la recomendación. Cada
+estudio declarará sus fuentes y su fecha de corte. Los cuadros de mando
+se construirán sobre el mismo ETL que alimenta el cuadro de mando del
+servicio.</p>
+<p>Caso practico. La pregunta del caso práctico sería que cámara
+conviene especificar en los próximos pliegos de movilidad de SANDETEL.
+En primer lugar se analizarían las necesidades mediante entrevista a
+SANDETEL y a dos policías locales, siendo estas la lectura de
+matrículas, el conteo, la visión nocturna y la integración con la
+plataforma horizontal. En segundo lugar se analizaría el mercado a
+partir de catálogos de seis fabricantes, con una ficha técnica
+normalizada y precios de referencia de licitaciones públicas de los
+últimos 24 meses. En tercer lugar se haría el análisis mediante una
+matriz multicriterio con prestaciones (40%), coste total en 5 años
+(30%), integración ONVIF y API (20%) y ciberseguridad (10%), con
+análisis de sensibilidad de los pesos. En cuarto lugar se podría hacer
+opcionalmente una prueba de campo de los dos finalistas en una
+intersección piloto. Los entregables serían: un informe de 15 páginas
+con resumen de una página, metodología, matriz, sensibilidad y
+recomendación; una hoja de cálculo con la matriz editable; cláusulas
+técnicas de pliego listas para usar; y una presentación de 10
+diapositivas para la dirección.</p>
+<h2 id="servicio-de-prevencion-de-riesgos-laborales">5. SERVICIO DE
+PREVENCION DE RIESGOS LABORALES</h2>
+<p>El servicio de prevención de riesgos laborales es un servicio muy
+importante dentro del contrato y por ello nuestra empresa le da la
+máxima importancia. La base del servicio será el Plan interno de Gestión
+General de Riesgos Laborales de SANDETEL validado el 11/07/2025, el cual
+no se sustituye sino que se opera. Antes del inicio de cada obra la
+técnica PRL revisará el Plan de Seguridad y Salud del contratista
+comparándolo con el estudio del proyecto, emitiendo un informe de
+observaciones en un plazo de cinco días. En cuanto a la acreditación del
+personal, ninguna persona entrará en un emplazamiento sin estar validada
+en PrevenLink, con certificado PRL, RLC/RNT del mes, aptitud medica y
+aceptación del PSS. Se realizará al menos una visita PRL por obra activa
+al mes y también siempre que entre un subcontratista nuevo. En cuanto al
+Servicio de Prevención Ajeno, la empresa cuenta con Asesora Bética SPA,
+que está acreditado por la autoridad laboral de Andalucía, durante todo
+el contrato, el cual pondrá a disposición del equipo un técnico superior
+con las tres especialidades para consultas en 48 horas y revisará
+trimestralmente nuestras actuaciones, figurando su compromiso firmado en
+el anexo. Además, la coordinación de seguridad y salud puntual se
+realizará mediante un coordinador con más de 200 horas de formación PRL,
+que se podrá activar en 5 días.</p>
+<p>Sistema SaaS de CAE. El sistema que se propone es PrevenLink, que es
+multientidad mediante un modelo multiinquilino en el que cada entidad
+gestiona sus centros, lo que permite atender a las más de 300 EE.LL. En
+cuanto a la gestión documental, gestiona evaluaciones de riesgos,
+formación, EPI y aptitudes con sus caducidades. En cuanto al control de
+accesos, dispone de un semáforo de acceso por trabajador y de una
+integración con TerraNodo para bloquear las órdenes de campo si un
+trabajador no está validado. En cuanto a las alertas, avisa de los
+vencimientos a 30, 15 y 5 días y de las incidencias en tiempo real.
+Dispone de panel con indicadores de cumplimiento por contratista y
+exportación a Excel y PDF. En cuanto a la seguridad, tiene cifrado
+AES-256, MFA obligatorio y cumplimiento del RGPD con DPA firmado. El SLA
+es del 99,9% mensual y las copias son diarias con retención de 35
+días.</p>
+<p>En conclusión, la empresa considera que la oferta presentada cumple
+con todo lo que se exige en los pliegos y aporta un valor añadido
+importante al servicio, por lo que confía en que sea valorada
+positivamente.</p>
+</body></html>
